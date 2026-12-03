@@ -6,3 +6,6 @@ processo de instalação:
  -cria um .gitignore add node_modules
  -criar um arquivo date.js onde vc irá fazer o processamento/funções
  -para rodar no terminal: node date.js
+
+ -para rodar em outra maquina a biblioteca, no terminal execute npm install
+ -depois o node date.js
